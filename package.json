@@ -1,0 +1,53 @@
+{
+  "name": "@luckylillia-dev/plugin-repeat-mute",
+  "version": "1.2.0",
+  "description": "检测 QQ 群连续复读并随机禁言部分跟读成员，支持 NTQQ 和官 Bot",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/LuckyLilliaDev/lucky-lillia-plugin-repeat-mute.git"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org"
+  },
+  "type": "module",
+  "main": "./lib/index.js",
+  "types": "./lib/index.d.ts",
+  "files": [
+    "lib"
+  ],
+  "engines": {
+    "node": ">=22.15"
+  },
+  "keywords": [
+    "luckylillia-plugin",
+    "qq",
+    "ntqq"
+  ],
+  "scripts": {
+    "build": "tsc -p .",
+    "test": "vitest run",
+    "prepack": "npm run build"
+  },
+  "peerDependencies": {
+    "@luckylillia-dev/plugin-sdk": "^1.0.1"
+  },
+  "devDependencies": {
+    "@luckylillia-dev/plugin-sdk": "npm:@luckylillia/plugin-sdk@^1.0.1",
+    "@types/node": "^24.12.4",
+    "typescript": "^7.0.2",
+    "vitest": "^4.1.11"
+  },
+  "llbot": {
+    "title": "复读禁言",
+    "category": "chat",
+    "icon": "repeat",
+    "description": "检测 QQ 群里的文字、图片和表情复读，随机禁言部分跟读成员。官 Bot 需要接收所有群消息及群管理权限。",
+    "service": {
+      "required": [
+        "bots",
+        "commands"
+      ]
+    }
+  }
+}
