@@ -15,7 +15,8 @@
   "main": "./lib/index.js",
   "types": "./lib/index.d.ts",
   "files": [
-    "lib"
+    "lib",
+    "assets"
   ],
   "engines": {
     "node": ">=22.15"
@@ -42,7 +43,7 @@
   "llbot": {
     "title": "复读禁言",
     "category": "chat",
-    "icon": "repeat",
+    "icon": "assets/icon.svg",
     "description": "检测 QQ 群里的文字、图片和表情复读，随机禁言部分跟读成员。官 Bot 需要接收所有群消息及群管理权限。",
     "service": {
       "required": [
