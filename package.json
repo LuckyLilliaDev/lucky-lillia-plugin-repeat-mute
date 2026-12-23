@@ -1,6 +1,6 @@
 {
   "name": "@luckylillia-dev/plugin-repeat-mute",
-  "version": "1.2.1",
+  "version": "1.2.2",
   "description": "检测 QQ 群连续复读并随机禁言部分跟读成员，支持 NTQQ 和官 Bot",
   "author": "LuckyLilliaDev",
   "repository": {
@@ -16,7 +16,8 @@
   "types": "./lib/index.d.ts",
   "files": [
     "lib",
-    "assets"
+    "assets",
+    "CHANGELOG.md"
   ],
   "engines": {
     "node": ">=22.15"
